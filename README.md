@@ -50,3 +50,5 @@ Before importing any `.PSD` into Live2D Cubism Editor, confirm all 9 technical s
 
 - **Practice License**: Free for personal Live2D Cubism rigging practice, rigging portfolio reels, YouTube/Twitch tutorials, and import testing. Please do not resell the unmodified `.PSD` as a standalone asset pack.
 - **Independent Tool Notice**: [VtuSnap (2dvtubermaker.com)](https://2dvtubermaker.com/?utm_source=github.com) is an independent tool and is not affiliated with or endorsed by Live2D Inc. It exports standard layered `.PSD`, transparent PNG `.ZIP`, and 120fps offline `.HTML`—not proprietary `.moc3` runtime files.
+
+- **Free 3-Level Browser-Local Live2D PSD Checker & Layer Viewer (No Upload, 10 Tech + 10 Rig Slots + Solo Dark-Halo Edge Inspector & PNG Export)**: [https://2dvtubermaker.com/tools/live2d-psd-viewer](https://2dvtubermaker.com/tools/live2d-psd-viewer?utm_source=github.com)
